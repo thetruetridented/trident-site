@@ -1236,6 +1236,9 @@ body {
 }
 
 .full-version-link {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1243,13 +1246,55 @@ body {
   padding: 12px 18px;
   width: fit-content;
   border-radius: 999px;
-  background: black;
+  background: #090a0d;
   color: var(--accent);
   font-size: 30px;
   text-decoration: none;
   animation: patreon-color-shift 4s linear infinite;
   transition: transform 160ms ease;
   transform-origin: left center;
+}
+
+.full-version-link::before,
+.full-version-link::after {
+  position: absolute;
+  z-index: -1;
+  content: "";
+  pointer-events: none;
+}
+
+.full-version-link::before {
+  inset: -90%;
+  background: conic-gradient(
+    from 210deg,
+    #00e5ff,
+    #006bff,
+    #a855f7,
+    #ff0022,
+    #20e66b,
+    #ffe600,
+    #f801a4,
+    #00e5ff
+  );
+  animation: premium-spectrum-spin 10s linear infinite;
+}
+
+.full-version-link::after {
+  inset: 2px;
+  border-radius: inherit;
+  background:
+    repeating-linear-gradient(
+      120deg,
+      rgba(0, 0, 0, 0.7) 0 18px,
+      rgba(0, 0, 0, 0.5) 18px 36px
+    ),
+    rgba(5, 6, 9, 0.56);
+}
+
+.full-version-link span,
+.full-version-link img {
+  position: relative;
+  z-index: 1;
 }
 
 .full-version-link:hover {
@@ -1273,6 +1318,12 @@ body {
 
   100% {
     color: var(--accent);
+  }
+}
+
+@keyframes premium-spectrum-spin {
+  to {
+    transform: rotate(360deg);
   }
 }
 
