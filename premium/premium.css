@@ -1,1 +1,64 @@
-.premium-card{max-width:38rem;margin:12vh auto 2rem;padding:2rem;background:#1b1626;color:#f5eef9;border:1px solid #59466c;border-radius:16px;box-sizing:border-box;line-height:1.5}.premium-card a{color:#e5c3fa}.premium-card button{font:inherit;font-weight:700;padding:.7rem 1.2rem;border:0;border-radius:8px;background:#d7abf4;color:#241231;cursor:pointer}.premium-card button:focus-visible{outline:3px solid #fff;outline-offset:3px}@media(max-width:680px){.premium-card{margin:6vh 1rem 2rem;padding:1.25rem}}
+.premium-wordmark {
+  font-size: clamp(1.25rem, 6vw, 2rem);
+}
+
+.premium-hero {
+  background:
+    radial-gradient(ellipse at 18% 100%, rgba(0, 107, 255, 0.22), transparent 64%),
+    #08090b;
+}
+
+.premium-hero .premium-content {
+  min-height: calc(100vh - 64px);
+  min-height: calc(100svh - 64px);
+  padding: 3rem max(24px, 7vw);
+}
+
+.premium-copy {
+  gap: 1rem;
+  max-width: 54rem;
+}
+
+.premium-copy .premium-kicker {
+  color: var(--accent);
+  font-size: clamp(0.875rem, 2vw, 1.125rem);
+  letter-spacing: 0.1em;
+  opacity: 1;
+}
+
+.premium-copy h1 {
+  font-size: clamp(2.5rem, 9vw, 6rem);
+  line-height: 0.95;
+  text-wrap: balance;
+}
+
+.premium-copy #message,
+.premium-copy noscript p {
+  max-width: 37rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(1rem, 2.4vw, 1.25rem);
+  line-height: 1.55;
+  opacity: 0.85;
+}
+
+.premium-copy .full-version-link {
+  max-width: 100%;
+  margin-top: 4px;
+  border: 1px solid var(--accent);
+  font-size: clamp(1.125rem, 3.6vw, 1.625rem);
+  text-align: left;
+  cursor: pointer;
+  animation: none;
+}
+
+.premium-copy .full-version-link:hover {
+  color: white;
+  background: #102733;
+  transform: none;
+}
+
+.premium-copy .full-version-link:focus-visible,
+.site-header .home-logo:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
+}

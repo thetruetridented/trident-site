@@ -1,11 +1,44 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
-<title>Enable Premium | TheTrueTrident</title><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/premium/premium.css">
-<script src="/premium/premium.js" defer></script></head>
-<body class="theme-crystal" data-page="premium"><main class="premium-card">
-<a href="/">TheTrueTrident</a><h1>Enable Premium</h1>
-<p id="message" role="status">Connect Patreon from the Enable Premium button in your Core mod’s config.</p>
-<form id="connect" method="post" hidden><input type="hidden" name="ticket"><input type="hidden" name="code"><input type="hidden" name="state"><button type="submit">Continue to Patreon</button></form>
-<noscript>Enable JavaScript to finish the connection, then return to your mod.</noscript>
-</main></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="noindex">
+    <title>Enable Premium | TheTrueTrident</title>
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/premium/premium.css?v=2">
+    <script src="/premium/premium.js" defer></script>
+  </head>
+  <body class="theme-crystal" data-page="premium">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="home-logo" href="/" aria-label="Home">
+          <img src="/images/dvd.png" alt="">
+        </a>
+        <div class="titlebar premium-wordmark">THETRUETRIDENT</div>
+      </nav>
+    </header>
+
+    <main class="site-main">
+      <section class="hero premium-hero" aria-labelledby="premium-title">
+        <div class="hero-content premium-content">
+          <div class="core-copy premium-copy">
+            <p class="premium-kicker">Core mods / Patreon</p>
+            <h1 id="premium-title">Enable Premium</h1>
+            <p id="message" role="status">In Minecraft, open your Core mod’s config and click Enable Premium to connect your Patreon account.</p>
+            <form id="connect" method="post" hidden>
+              <input type="hidden" name="ticket">
+              <button class="full-version-link" type="submit">
+                <img src="/images/patreon-icon.png" alt="">
+                <span>Continue to Patreon</span>
+              </button>
+            </form>
+            <noscript><p>Enable JavaScript, then reopen this page from Minecraft to connect Patreon.</p></noscript>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

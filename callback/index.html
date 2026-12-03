@@ -1,11 +1,41 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
-<title>Patreon callback | TheTrueTrident</title><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/premium/premium.css">
-<script src="/premium/premium.js" defer></script></head>
-<body class="theme-crystal" data-page="callback"><main class="premium-card">
-<a href="/">TheTrueTrident</a><h1>Finishing Patreon sign-in</h1>
-<p id="message" role="status">Checking your Patreon membership…</p>
-<form id="connect" method="post" hidden><input type="hidden" name="ticket"><input type="hidden" name="code"><input type="hidden" name="state"><button type="submit">Continue to Patreon</button></form>
-<noscript>Enable JavaScript to finish the connection, then return to your mod.</noscript>
-</main></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="noindex">
+    <title>Patreon sign-in | TheTrueTrident</title>
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/premium/premium.css?v=2">
+    <script src="/premium/premium.js" defer></script>
+  </head>
+  <body class="theme-crystal" data-page="callback">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="home-logo" href="/" aria-label="Home">
+          <img src="/images/dvd.png" alt="">
+        </a>
+        <div class="titlebar premium-wordmark">THETRUETRIDENT</div>
+      </nav>
+    </header>
+
+    <main class="site-main">
+      <section class="hero premium-hero" aria-labelledby="premium-title">
+        <div class="hero-content premium-content">
+          <div class="core-copy premium-copy">
+            <p class="premium-kicker">Core Premium / Patreon</p>
+            <h1 id="premium-title">Finishing Patreon sign-in</h1>
+            <p id="message" role="status">Checking your Patreon membership…</p>
+            <form id="connect" method="post" hidden>
+              <input type="hidden" name="code">
+              <input type="hidden" name="state">
+            </form>
+            <noscript><p>Enable JavaScript, then reopen this page from Minecraft to connect Patreon.</p></noscript>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
