@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="noindex">
+    <title>Cartcore Premium | TheTrueTrident</title>
+    <link rel="icon" href="../../images/favicon.png">
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="../core-premium.css?v=1">
+    <script src="../premium.js?v=5" defer></script>
+  </head>
+  <body class="theme-cart" data-page="premium" data-core="cartcore">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="home-logo" href="../../" aria-label="Home"><img src="../../images/dvd.png" alt=""></a>
+        <div class="titlebar core-premium-brand">THETRUETRIDENT</div>
+      </nav>
+    </header>
+    <main class="site-main">
+      <section class="hero core-premium-hero" aria-labelledby="premium-title">
+        <video id="corebg" src="../../images/cart.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
+        <div class="hero-content core-premium-content">
+          <h1 id="premium-title">Cartcore Premium</h1>
+          <p id="message" role="status">Open Cartcore's config in Minecraft and click Enable Premium to connect your Patreon account.</p>
+          <form id="connect" method="post" hidden>
+            <input type="hidden" name="ticket">
+            <button class="core-premium-button" type="submit">Continue to Patreon</button>
+          </form>
+          <div class="core-premium-subscribe">
+            <p>Not subscribed? Subscribe at the</p>
+            <a class="core-premium-button" href="https://www.patreon.com/c/thetruetrident/membership">
+              <img src="../../images/patreon-icon.png" alt=""> PATREON
+            </a>
+          </div>
+          <noscript><p>Enable JavaScript, then reopen this page from Minecraft to connect Patreon.</p></noscript>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

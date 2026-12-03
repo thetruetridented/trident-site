@@ -1,0 +1,87 @@
+.core-premium-brand {
+  font-size: clamp(1.25rem, 6vw, 2rem);
+}
+
+.core-premium-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(0, 0, 0, .62);
+  pointer-events: none;
+}
+
+.core-premium-hero .core-premium-content {
+  align-items: center;
+  gap: 1rem;
+  padding: 3rem max(24px, 6vw);
+  color: white;
+  text-align: center;
+}
+
+.core-premium-content h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  line-height: .94;
+  text-wrap: balance;
+}
+
+.core-premium-content p {
+  max-width: 38rem;
+  margin: 0 auto;
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  line-height: 1.25;
+  text-wrap: pretty;
+}
+
+.core-premium-subscribe {
+  margin-top: .75rem;
+}
+
+.core-premium-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  padding: .65rem 1.25rem;
+  border: 1px solid white;
+  border-radius: 999px;
+  background: #000;
+  color: white;
+  font: inherit;
+  font-size: clamp(1.15rem, 3vw, 1.55rem);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.core-premium-subscribe .core-premium-button {
+  margin-top: .6rem;
+}
+
+.core-premium-button img {
+  width: 1.5em;
+  height: 1.5em;
+  object-fit: contain;
+}
+
+.core-premium-button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .core-premium-button:hover {
+    animation: core-premium-stretch 290ms ease-out both;
+  }
+}
+
+@keyframes core-premium-stretch {
+  0% { transform: scale(1, 1); }
+  37% { transform: scale(1.19, .93); }
+  69% { transform: scale(1.06, 1.16); }
+  100% { transform: scale(1.12, 1.09); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .core-premium-hero #corebg { visibility: hidden; }
+}

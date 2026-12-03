@@ -19,7 +19,7 @@
   }
   const ticket = new URLSearchParams(fragment).get('pair');
   if (/^[A-Za-z0-9_-]{43}$/.test(ticket ?? '')) {
-    message.textContent = 'Continue only if you just clicked Enable Premium in your own Minecraft client. Any active paid tier unlocks Premium.';
+    message.textContent = 'Continue only if you just clicked Enable Premium in your own Minecraft client. Your Core tier or TriCore unlocks Premium.';
     form.action = api + '/oauth/start';
     form.elements.namedItem('ticket').value = ticket;
     form.hidden = false;
@@ -27,7 +27,7 @@
   }
   const results = new Map([
     ['enabled','Premium is enabled. You can close this tab and return to Minecraft.'],
-    ['not-eligible','Patreon did not report an active paid membership. If you subscribe with this account, the mod can pick it up on a later check.'],
+    ['not-eligible','Patreon did not report an eligible membership for this Core. Subscribe to its tier or TriCore with this account, then return to Minecraft.'],
     ['expired','This sign-in expired or was already used. Return to Minecraft and click Enable Premium again.'],
     ['retry','Patreon verification is temporarily unavailable. Return to Minecraft and try again.']
   ]);
