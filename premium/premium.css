@@ -14,7 +14,8 @@ body[data-page="callback"],
   padding: 3rem max(24px, 7vw);
 }
 
-
+.premium-copy {
+  gap: 1rem;
   color: #000;
   max-width: 54rem;
 }
