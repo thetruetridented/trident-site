@@ -8,8 +8,8 @@
     <title>Bridgecore Premium | TheTrueTrident</title>
     <link rel="icon" href="../../images/favicon.png">
     <link rel="stylesheet" href="../../styles.css">
-    <link rel="stylesheet" href="../core-premium.css?v=1">
-    <script src="../premium.js?v=5" defer></script>
+    <link rel="stylesheet" href="../core-premium.css?v=2">
+    <script src="../premium.js?v=6" defer></script>
   </head>
   <body class="theme-bridge" data-page="premium" data-core="bridgecore">
     <header class="site-header">
@@ -20,7 +20,7 @@
     </header>
     <main class="site-main">
       <section class="hero core-premium-hero" aria-labelledby="premium-title">
-        <video id="corebg" src="../../images/bridge.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
+        <video id="corebg" src="../../images/bridge.mp4" muted loop playsinline preload="auto" aria-hidden="true"></video>
         <div class="hero-content core-premium-content">
           <h1 id="premium-title">Bridgecore Premium</h1>
           <p id="message" role="status">Open Bridgecore's config in Minecraft and click Enable Premium to connect your Patreon account.</p>
@@ -36,6 +36,7 @@
           </div>
           <noscript><p>Enable JavaScript, then reopen this page from Minecraft to connect Patreon.</p></noscript>
         </div>
+        <button type="button" class="core-premium-motion" hidden>Play background video</button>
       </section>
     </main>
   </body>

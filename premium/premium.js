@@ -1,5 +1,30 @@
 (() => {
   'use strict';
+  if (document.body.dataset.core) {
+    const video = document.querySelector('#corebg');
+    const motion = document.querySelector('.core-premium-motion');
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const label = () => {
+      motion.textContent = video.paused ? 'Play background video' : 'Pause background video';
+    };
+    const play = () => { video.play().catch(label); };
+    const preview = () => {
+      if (video.paused && !video.currentTime && Number.isFinite(video.duration)) {
+        video.currentTime = Math.min(1, video.duration / 2);
+      }
+    };
+    if (reduced.matches) {
+      if (video.readyState >= 1) preview();
+      else video.addEventListener('loadedmetadata', preview, {once: true});
+    } else {
+      play();
+    }
+    video.addEventListener('play', label);
+    video.addEventListener('pause', label);
+    motion.addEventListener('click', () => { if (video.paused) play(); else video.pause(); });
+    label();
+    motion.hidden = false;
+  }
   const api = 'https://sussyrakas.onrender.com/patreon-premium';
   const form = document.querySelector('#connect'), message = document.querySelector('#message');
   const query = new URLSearchParams(location.search);

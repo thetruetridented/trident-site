@@ -82,6 +82,25 @@
   100% { transform: scale(1.12, 1.09); }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .core-premium-hero #corebg { visibility: hidden; }
+.core-premium-motion {
+  position: absolute;
+  z-index: 2;
+  right: 1rem;
+  bottom: .75rem;
+  padding: .35rem .75rem;
+  color: white;
+  background: #000;
+  border: 1px solid white;
+  border-radius: 999px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.core-premium-motion:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+.core-premium-hero .core-premium-content {
+  padding-bottom: 5rem;
 }
