@@ -2,15 +2,6 @@
   font-size: clamp(1.25rem, 6vw, 2rem);
 }
 
-.core-premium-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: rgba(0, 0, 0, .62);
-  pointer-events: none;
-}
-
 .core-premium-hero .core-premium-content {
   align-items: center;
   gap: 1rem;
@@ -24,6 +15,11 @@
   font-size: clamp(2.5rem, 8vw, 6rem);
   line-height: .94;
   text-wrap: balance;
+}
+
+.core-premium-content h1,
+.core-premium-content p {
+  text-shadow: 0 1px 3px #000, 0 2px 8px rgba(0, 0, 0, .65);
 }
 
 .core-premium-content p {
