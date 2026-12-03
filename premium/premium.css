@@ -2,10 +2,10 @@
   font-size: clamp(1.25rem, 6vw, 2rem);
 }
 
+body[data-page="premium"],
+body[data-page="callback"],
 .premium-hero {
-  background:
-    radial-gradient(ellipse at 18% 100%, rgba(0, 107, 255, 0.22), transparent 64%),
-    #08090b;
+  background: #ff0000;
 }
 
 .premium-hero .premium-content {
@@ -14,13 +14,13 @@
   padding: 3rem max(24px, 7vw);
 }
 
-.premium-copy {
-  gap: 1rem;
+
+  color: #000;
   max-width: 54rem;
 }
 
 .premium-copy .premium-kicker {
-  color: var(--accent);
+  color: inherit;
   font-size: clamp(0.875rem, 2vw, 1.125rem);
   letter-spacing: 0.1em;
   opacity: 1;
@@ -38,13 +38,14 @@
   font-family: Arial, Helvetica, sans-serif;
   font-size: clamp(1rem, 2.4vw, 1.25rem);
   line-height: 1.55;
-  opacity: 0.85;
+  opacity: 1;
 }
 
 .premium-copy .full-version-link {
   max-width: 100%;
   margin-top: 4px;
-  border: 1px solid var(--accent);
+  border: 1px solid #000;
+  color: #fff;
   font-size: clamp(1.125rem, 3.6vw, 1.625rem);
   text-align: left;
   cursor: pointer;
@@ -53,7 +54,7 @@
 
 .premium-copy .full-version-link:hover {
   color: white;
-  background: #102733;
+  background: #222;
   transform: none;
 }
 
