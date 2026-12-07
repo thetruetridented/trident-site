@@ -1499,7 +1499,7 @@ body {
 }
 
 .feature-focus-layout > .notice-grid {
-  order: 0;
+  order: 2;
 }
 
 .feature-focus-layout > .feature-focus {
@@ -1507,19 +1507,19 @@ body {
 }
 
 .feature-focus-layout > .feature-showcase {
-  order: 2;
-}
-
-.feature-focus-layout > .server-guide {
   order: 3;
 }
 
-.feature-focus-layout > .downloads-section {
+.feature-focus-layout > .server-guide {
   order: 4;
 }
 
-.feature-focus-layout > .changelog-dock {
+.feature-focus-layout > .downloads-section {
   order: 5;
+}
+
+.feature-focus-layout > .changelog-dock {
+  order: 6;
 }
 
 .feature-focus-heading {
