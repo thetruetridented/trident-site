@@ -1493,6 +1493,35 @@ body {
   margin-top: 72px;
 }
 
+.feature-focus-layout {
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-focus-layout > .notice-grid {
+  order: 0;
+}
+
+.feature-focus-layout > .feature-focus {
+  order: 1;
+}
+
+.feature-focus-layout > .feature-showcase {
+  order: 2;
+}
+
+.feature-focus-layout > .server-guide {
+  order: 3;
+}
+
+.feature-focus-layout > .downloads-section {
+  order: 4;
+}
+
+.feature-focus-layout > .changelog-dock {
+  order: 5;
+}
+
 .feature-focus-heading {
   margin: 0;
 }
@@ -1554,6 +1583,25 @@ body {
   color: rgba(255, 255, 255, 0.72);
   font-size: 20px;
   line-height: 1.45;
+}
+
+.feature-focus-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin-top: 24px;
+  padding: 10px 18px;
+  background: var(--accent);
+  color: black;
+  font: inherit;
+  font-size: 20px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.feature-focus-link:hover {
+  filter: brightness(1.08);
 }
 
 .section-heading p {
