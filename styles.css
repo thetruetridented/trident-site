@@ -712,6 +712,12 @@ body {
   line-height: 0.72;
 }
 
+.colorforge-hero-art {
+  display: block;
+  width: min(100%, 720px);
+  height: auto;
+}
+
 .colorforge-lead {
   max-width: 620px;
   margin: 34px 0 0;
