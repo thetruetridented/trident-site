@@ -2741,14 +2741,19 @@ body.theme-brawlhalla-rankings::before {
   content: "";
   pointer-events: none;
   background: url("images/brawlhalla/background.svg") center / cover no-repeat;
-  opacity: 0.12;
-  filter: hue-rotate(145deg) saturate(1.45);
+  opacity: 0.28;
+  filter: hue-rotate(145deg) saturate(1.45) contrast(1.18);
 }
 
 body.theme-mlojnir::before,
 body.theme-brawlhalla-rankings::before {
   filter: grayscale(1) brightness(0.72);
-  opacity: 0.08;
+  opacity: 0.18;
+}
+
+body.theme-colorforge::before {
+  opacity: 0.42;
+  filter: hue-rotate(145deg) saturate(1.45) contrast(1.24);
 }
 
 body.theme-maps > *,
@@ -2885,12 +2890,30 @@ body.theme-colorforge {
 
 .theme-colorforge .palette-name-control input,
 .theme-colorforge .preset-palette-control select,
-.theme-colorforge .web-hue-control,
-.theme-colorforge .palette-group,
 .theme-colorforge .pushbyte-control select,
 .theme-colorforge .form-status {
   background: #b20d42;
   color: white;
+}
+
+.theme-colorforge .web-hue-control,
+.theme-colorforge .palette-group {
+  position: relative;
+  isolation: isolate;
+  border: 0;
+  background: transparent;
+  color: white;
+}
+
+.theme-colorforge .web-hue-control::before,
+.theme-colorforge .palette-group::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  background: #b20d42;
+  -webkit-mask: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
+  mask: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
 }
 
 .theme-colorforge .palette-group legend,
