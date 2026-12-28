@@ -2893,7 +2893,7 @@ body.theme-colorforge {
   inset: 0;
   content: "";
   background: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
-  filter: brightness(0);
+  filter: brightness(0) invert(1);
   opacity: 0.1;
   image-rendering: crisp-edges;
 }
