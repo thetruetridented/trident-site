@@ -2821,6 +2821,11 @@ body.theme-colorforge {
   color: white;
 }
 
+.theme-colorforge .colorforge-hero-title h1 {
+  font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif;
+  text-shadow: 0 3px 0 rgba(0, 0, 0, 0.85), 0 7px 14px rgba(0, 0, 0, 0.58);
+}
+
 .theme-colorforge .swf-drop-section,
 .theme-colorforge .palette-section,
 .theme-colorforge .build-section {
