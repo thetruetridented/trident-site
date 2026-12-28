@@ -32,28 +32,31 @@
   if (typeof module !== "undefined" && module.exports) module.exports = { weekOf, featuredIndex, WEEK_MS, MONDAY_EPOCH };
   if (typeof document === "undefined") return;
   const cards = [...document.querySelectorAll("#map-grid .map-card")];
+  const featuredMapId = "765074";
   const get = id => document.getElementById(id);
   const dateFmt = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
   let lastWeek = null;
   function render() {
     const time = Date.now(), week = weekOf(time);
     if (week === lastWeek || !cards.length) return;
-    const card = cards[featuredIndex(cards.length, time)];
+    const card = cards.find(item => item.dataset.mapId === featuredMapId) || cards[featuredIndex(cards.length, time)];
     const source = card.querySelector(".map-source");
+    const download = card.querySelector(".map-download");
     const image = card.querySelector("img");
     const name = card.querySelector("h3").textContent;
     get("featured-image").src = image.getAttribute("src");
     get("featured-image").alt = image.alt;
-    get("featured-image-link").href = source.href;
-    get("featured-image-link").setAttribute("aria-label", "See " + name + " on GameBanana");
+    get("featured-image-link").href = source ? source.href : download.href;
+    get("featured-image-link").setAttribute("aria-label", source ? "See " + name + " details" : "Download " + name);
     get("featured-title").textContent = name;
     const buttons = [...card.querySelector(".map-actions").children].map(node => node.cloneNode(true));
     get("featured-actions").replaceChildren(...buttons);
-    get("featured-source").href = source.href;
+    get("featured-source").hidden = !source;
+    if (source) get("featured-source").href = source.href;
     const start = new Date(MONDAY_EPOCH + week * WEEK_MS);
     const end = new Date(start.getTime() + 6 * 24 * 60 * 60 * 1000);
     get("feature-week").dateTime = start.toISOString().slice(0, 10);
-    get("feature-week").textContent = dateFmt.format(start) + " – " + dateFmt.format(end) + " / UTC";
+    get("feature-week").textContent = card.dataset.mapId === featuredMapId ? "IRIS ETERNITIES END" : dateFmt.format(start) + " – " + dateFmt.format(end) + " / UTC";
     lastWeek = week;
   }
   render();
