@@ -2848,9 +2848,8 @@ body.theme-colorforge {
   z-index: 0;
   inset: 0;
   content: "";
-  background: #000000;
-  -webkit-mask: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
-  mask: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
+  background: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
+  filter: brightness(0);
 }
 
 .theme-colorforge .swf-drop > * {
@@ -2917,9 +2916,8 @@ body.theme-colorforge {
   z-index: 0;
   inset: 0;
   content: "";
-  background: #000000;
-  -webkit-mask: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
-  mask: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
+  background: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
+  filter: brightness(0);
 }
 
 .theme-colorforge .web-hue-control > *,
