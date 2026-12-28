@@ -2889,7 +2889,7 @@ body.theme-colorforge {
   column-gap: 12px;
   border: 0;
   outline: 0;
-  background: #1b1b1b !important;
+  background: #000000 !important;
   color: white;
   text-align: left;
 }
@@ -2914,7 +2914,7 @@ body.theme-colorforge {
 .theme-colorforge .swf-drop.has-file,
 .theme-colorforge .swf-drop.has-error {
   border: 0;
-  background: #1b1b1b !important;
+  background: #000000 !important;
 }
 
 .theme-colorforge .swf-drop:hover::before,
@@ -3271,7 +3271,7 @@ body.theme-brawlhalla-rankings::before {
 }
 
 .theme-colorforge .swf-drop {
-  background: #1b1b1b !important;
+  background: #000000 !important;
 }
 
 .theme-colorforge .palette-group legend,
