@@ -2858,6 +2858,7 @@ body.theme-colorforge {
   background: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
   filter: brightness(0);
   opacity: 0.62;
+  image-rendering: crisp-edges;
 }
 
 .theme-colorforge .swf-drop > * {
@@ -2927,6 +2928,7 @@ body.theme-colorforge {
   background: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
   filter: brightness(0);
   opacity: 0.62;
+  image-rendering: crisp-edges;
 }
 
 .theme-colorforge .web-hue-control > *,
