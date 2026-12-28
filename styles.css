@@ -2810,7 +2810,7 @@ body.theme-colorforge {
 .theme-colorforge .swf-drop-section,
 .theme-colorforge .palette-section,
 .theme-colorforge .build-section {
-  --colorforge-panel: #d3134d;
+  --colorforge-panel: #000000;
   isolation: isolate;
   background: transparent;
 }
@@ -2854,7 +2854,7 @@ body.theme-colorforge {
   z-index: 0;
   inset: 0;
   content: "";
-  background: #b20d42;
+  background: #000000;
   -webkit-mask: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
   mask: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
 }
@@ -2923,7 +2923,7 @@ body.theme-colorforge {
   z-index: 0;
   inset: 0;
   content: "";
-  background: #b20d42;
+  background: #000000;
   -webkit-mask: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
   mask: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
 }
