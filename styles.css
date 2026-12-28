@@ -3247,6 +3247,10 @@ body.theme-colorforge {
   background: transparent;
 }
 
+.theme-brawlhalla-rankings .rankings-hero h1 {
+  font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif;
+}
+
 body.theme-brawlhalla-rankings::before {
   opacity: 0.26;
   filter: grayscale(1) brightness(0.78) contrast(1.18);
