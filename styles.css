@@ -2844,24 +2844,15 @@ body.theme-colorforge {
 
 .theme-colorforge .swf-drop-section::before,
 .theme-colorforge .palette-section::before {
-  position: absolute;
-  z-index: 0;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  display: block;
+  display: none;
+}
+
+.theme-colorforge .swf-drop-section,
+.theme-colorforge .palette-section {
   width: 100vw;
-  border: 0;
-  content: "";
-  transform: translateX(-50%);
-}
-
-.theme-colorforge .swf-drop-section::before {
-  background: #000000;
-}
-
-.theme-colorforge .palette-section::before {
-  background: #ffffff;
+  margin-left: calc(50% - 50vw);
+  padding-right: max(24px, calc((100vw - 1180px) / 2));
+  padding-left: max(24px, calc((100vw - 1180px) / 2));
 }
 
 .theme-colorforge .swf-drop-section::before,
