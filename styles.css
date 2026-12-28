@@ -2697,4 +2697,17 @@ body {
 .theme-mlojnir .version-button:hover,
 .theme-brawlhalla-rankings .rankings-controls select:hover {
   background: transparent url("images/brawlhalla/buttonhovered-tinted.png") center / 100% 100% no-repeat !important;
+  color: #050505 !important;
+  text-shadow: none !important;
+}
+
+.theme-maps .feature-skip,
+.theme-maps .profile-link,
+.theme-maps .map-download,
+.theme-colorforge .colorforge-download-button,
+.theme-colorforge .outline-button,
+.theme-colorforge .build-button,
+.theme-mlojnir .version-button,
+.theme-brawlhalla-rankings .rankings-controls select {
+  text-shadow: none !important;
 }
