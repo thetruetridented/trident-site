@@ -2982,8 +2982,9 @@ body.theme-colorforge {
 
 .theme-colorforge .palette-name-control input:focus,
 .theme-colorforge .preset-palette-control select:focus {
-  outline: 2px solid #ff1717;
-  outline-offset: 2px;
+  outline: 0;
+  outline-offset: 0;
+  box-shadow: none;
 }
 
 .theme-colorforge .web-hue-control,
