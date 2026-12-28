@@ -2795,7 +2795,7 @@ body.theme-brawlhalla-rankings::-webkit-scrollbar-thumb:hover {
 }
 
 body.theme-colorforge {
-  --brawl-scroll-thumb: #ff6685;
+  --brawl-scroll-thumb: #ff1717;
   background: #080808;
   color: white;
 }
@@ -2803,6 +2803,12 @@ body.theme-colorforge {
 .theme-colorforge .colorforge-page {
   background: transparent;
   color: white;
+}
+
+.theme-colorforge .colorforge-download-button {
+  min-width: 250px;
+  padding: 24px 42px;
+  font-size: 24px;
 }
 
 .theme-colorforge .colorforge-intro h1,
@@ -2876,7 +2882,7 @@ body.theme-colorforge {
 
 .theme-colorforge .swf-drop:hover::before,
 .theme-colorforge .swf-drop.is-dragging::before {
-  background: #c3134e;
+  background: #e0001b;
 }
 
 .theme-colorforge .drop-folder {
@@ -2906,7 +2912,7 @@ body.theme-colorforge {
 .theme-colorforge .preset-palette-control select,
 .theme-colorforge .pushbyte-control select,
 .theme-colorforge .form-status {
-  background: #b20d42;
+  background: #c90016;
   color: white;
 }
 
@@ -2979,6 +2985,7 @@ body.theme-colorforge {
 .theme-colorforge .color-control > span,
 .theme-colorforge .color-control code,
 .theme-colorforge .pushbyte-control > span,
-.theme-colorforge .form-status {
+.theme-colorforge .form-status,
+.theme-colorforge .palette-note {
   color: rgba(255, 255, 255, 0.72);
 }
