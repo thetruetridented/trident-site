@@ -151,7 +151,18 @@
 .theme-colorforge .build-button:hover::after,
 .theme-mlojnir .version-button:hover::after,
 .theme-brawlhalla-rankings .rankings-controls select:hover::after {
-  opacity: 1;
+  opacity: 0;
+}
+
+.theme-maps .feature-skip:hover,
+.theme-maps .profile-link:hover,
+.theme-maps .map-download:hover,
+.theme-colorforge .colorforge-download-button:hover,
+.theme-colorforge .outline-button:hover,
+.theme-colorforge .build-button:hover,
+.theme-mlojnir .version-button:hover,
+.theme-brawlhalla-rankings .rankings-controls select:hover {
+  background-image: url("../../images/brawlhalla/buttonhovered-tinted.png");
 }
 
 .theme-maps .map-download:hover {
