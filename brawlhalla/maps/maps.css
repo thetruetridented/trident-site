@@ -47,7 +47,7 @@
 .map-install { border-top: 1px solid #333; margin-top: 52px; padding-top: 28px; }
 .map-install h2 { font-size: 31px; font-weight: 400; margin: 0 0 12px; }
 .map-install p { max-width: 900px; font-size: 14px; margin: 7px 0; }
-.map-footer { border-top: 1px solid #333; padding: 24px 32px; color: #aaa; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font: 12px "Eras Bold ITC", Arial, Helvetica, sans-serif; }
+.map-footer { padding: 24px 32px; color: #aaa; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font: 12px "Eras Bold ITC", Arial, Helvetica, sans-serif; }
 .map-footer a { color: #ff4141; text-decoration: none; }
 @media (max-width: 1250px) { .theme-maps .navbar { justify-content: flex-start; padding-left: 90px; } .theme-maps .titlebar { font-size: 26px; } }
 @media (max-width: 1000px) { .maps-page { width: calc(100% - 64px); } .map-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
