@@ -3217,15 +3217,15 @@ body.theme-colorforge {
 @media (min-width: 801px) {
   .theme-brawlhalla-rankings .rankings-controls {
     position: relative;
-    grid-template-columns: minmax(180px, max-content) minmax(78px, 1fr);
-    padding-right: 70px;
+    grid-template-columns: minmax(180px, max-content) minmax(0, 1fr);
+    padding-right: 0;
   }
+}
 
-  .theme-brawlhalla-rankings .rankings-toggle {
-    position: absolute;
-    top: 0;
-    right: 0;
-  }
+.theme-brawlhalla-rankings .rankings-region,
+.theme-brawlhalla-rankings .rankings-region:hover,
+.theme-brawlhalla-rankings .rankings-region:focus-within {
+  width: 100%;
 }
 }
 

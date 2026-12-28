@@ -6,13 +6,12 @@ const CONCURRENCY = 8;
 
 const legendSelect = document.getElementById("legend-select");
 const regionSelect = document.getElementById("region-select");
-const showProsToggle = document.getElementById("show-pros-toggle");
 const statusLine = document.getElementById("rankings-status");
 const rankingsBody = document.getElementById("rankings-body");
 
 const statsCache = new Map();
-const PRO_PLAYER_IDS = new Set(["4077949", "20778713", "42206820", "71809945", "6193054", "24116692", "110282750"]);
-const CONTENT_CREATOR_PLAYER_IDS = new Set(["3666461", "42206820", "6193054", "24116692", "71960285", "26941318", "110282750"]);
+const PRO_PLAYER_IDS = new Set(["4077949", "20778713", "42206820", "71809945", "6193054", "24116692", "110282750", "3113881"]);
+const CONTENT_CREATOR_PLAYER_IDS = new Set(["3666461", "42206820", "6193054", "24116692", "71960285", "26941318", "110282750", "3113881"]);
 const SEMI_PRO_PLAYER_IDS = new Set(["97534882", "20849670", "84122951", "1546291", "71960285", "26941318", "40843260"]);
 const FORCED_LEGEND_PLAYERS = [
   { legendId: 52, playerId: 7140519 },
@@ -82,11 +81,7 @@ function playerTags(playerId) {
 }
 
 function visibleRows(rows) {
-  if (showProsToggle?.checked) {
-    return rows;
-  }
-
-  return rows.filter((row) => !PRO_PLAYER_IDS.has(String(row.playerId)));
+  return rows;
 }
 
 async function fetchJson(url) {
@@ -394,7 +389,6 @@ async function init() {
       renderLegendRankings();
     });
     regionSelect.addEventListener("change", renderLegendRankings);
-    showProsToggle?.addEventListener("change", () => renderRows(currentRankingRows));
     await renderLegendRankings();
   } catch (error) {
     legendSelect.innerHTML = `<option>API unavailable</option>`;
