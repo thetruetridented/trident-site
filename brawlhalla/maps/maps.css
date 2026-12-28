@@ -188,3 +188,14 @@
   font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif;
   text-shadow: 0 2px 0 rgba(0, 0, 0, 0.55), 0 4px 12px rgba(0, 0, 0, 0.42);
 }
+
+.theme-maps .feature-skip:hover,
+.theme-maps .profile-link:hover,
+.theme-maps .map-download:hover,
+.theme-colorforge .colorforge-download-button:hover,
+.theme-colorforge .outline-button:hover,
+.theme-colorforge .build-button:hover,
+.theme-mlojnir .version-button:hover,
+.theme-brawlhalla-rankings .rankings-controls select:hover {
+  background: transparent url("../../images/brawlhalla/buttonhovered-tinted.png") center / 100% 100% no-repeat !important;
+}
