@@ -2877,10 +2877,14 @@ body.theme-colorforge {
 .theme-colorforge .swf-drop {
   position: relative;
   isolation: isolate;
+  grid-template-columns: 32px minmax(0, 1fr);
+  justify-content: start;
+  column-gap: 12px;
   border: 0;
   outline: 0;
   background: transparent;
   color: white;
+  text-align: left;
 }
 
 .theme-colorforge .swf-drop::before {
@@ -2952,6 +2956,21 @@ body.theme-colorforge {
 .theme-colorforge .form-status {
   background: #c90016;
   color: white;
+}
+
+.theme-colorforge .palette-name-control input,
+.theme-colorforge .preset-palette-control select {
+  border: 0;
+  border-radius: 0;
+  background: transparent url("images/brawlhalla/button.png") center / 100% 100% no-repeat;
+  color: #050505;
+  font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif !important;
+}
+
+.theme-colorforge .palette-name-control input:focus,
+.theme-colorforge .preset-palette-control select:focus {
+  outline: 2px solid #ff1717;
+  outline-offset: 2px;
 }
 
 .theme-colorforge .web-hue-control,
@@ -3066,5 +3085,15 @@ body.theme-colorforge {
 .theme-colorforge .pushbyte-control > span,
 .theme-colorforge .form-status,
 .theme-colorforge .palette-note {
-  color: rgba(255, 255, 255, 0.72);
+  color: #000000;
+}
+
+.theme-colorforge .palette-section .palette-group,
+.theme-colorforge .palette-section .web-hue-control,
+.theme-colorforge .palette-section .palette-group legend,
+.theme-colorforge .palette-section .web-hue-control span,
+.theme-colorforge .palette-section .web-hue-control output,
+.theme-colorforge .palette-section .color-control > span,
+.theme-colorforge .palette-section .color-control code {
+  color: #000000;
 }
