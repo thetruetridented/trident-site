@@ -3097,7 +3097,29 @@ body.theme-colorforge {
 }
 
 .theme-brawlhalla-rankings .rankings-controls {
-  grid-template-columns: minmax(0, 1fr) minmax(94px, 0.55fr) minmax(84px, 0.5fr);
+  grid-template-columns: minmax(180px, max-content) minmax(78px, 0.45fr) minmax(72px, 0.35fr);
+}
+
+.theme-brawlhalla-rankings .rankings-controls label:first-child {
+  min-width: 180px;
+}
+
+.theme-brawlhalla-rankings #legend-select {
+  width: max-content;
+  min-width: 100%;
+  field-sizing: content;
+}
+
+@media (max-width: 800px) {
+  .theme-brawlhalla-rankings .rankings-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .theme-brawlhalla-rankings .rankings-controls label:first-child,
+  .theme-brawlhalla-rankings #legend-select {
+    width: 100%;
+    min-width: 0;
+  }
 }
 
 .theme-brawlhalla-rankings .rankings-toggle {
