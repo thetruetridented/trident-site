@@ -2964,6 +2964,22 @@ body.theme-colorforge {
   appearance: none;
 }
 
+.theme-colorforge .web-hue-control input {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+
+.theme-colorforge .web-hue-control input::-webkit-slider-runnable-track {
+  width: 28px;
+  background: transparent;
+}
+
+.theme-colorforge .web-hue-control input::-moz-range-track {
+  width: 28px;
+  background: transparent;
+}
+
 .theme-colorforge .web-hue-control input::-moz-range-thumb {
   width: 28px;
   height: 34px;
