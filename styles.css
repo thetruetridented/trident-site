@@ -2753,7 +2753,7 @@ body.theme-brawlhalla-rankings::before {
 
 body.theme-colorforge::before {
   opacity: 0.34;
-  filter: hue-rotate(145deg) saturate(1.25) brightness(0.58) contrast(1.18);
+  filter: grayscale(1) brightness(0.58) contrast(1.18);
 }
 
 body.theme-maps > *,
