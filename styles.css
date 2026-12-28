@@ -3138,8 +3138,81 @@ body.theme-colorforge {
 }
 
 .theme-brawlhalla-rankings .rankings-toggle {
-  padding-right: 10px;
-  padding-left: 10px;
+  position: relative;
+  z-index: 3;
+  width: 58px;
+  min-height: 58px;
+  justify-self: end;
+  justify-content: center;
+  padding: 0;
+  background: transparent url("images/brawlhalla/button.png") center / 100% 100% no-repeat;
+  color: #050505;
+}
+
+.theme-brawlhalla-rankings .rankings-toggle-text {
+  position: absolute;
+  right: calc(100% + 10px);
+  width: max-content;
+  max-width: none;
+  margin: 0;
+  padding: 8px 10px;
+  background: white;
+  color: #050505;
+  font-size: 14px;
+  pointer-events: none;
+  transform: translateX(5px);
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.theme-brawlhalla-rankings .rankings-toggle:hover .rankings-toggle-text,
+.theme-brawlhalla-rankings .rankings-toggle:focus-within .rankings-toggle-text {
+  max-width: none;
+  margin-right: 0;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.theme-brawlhalla-rankings .rankings-toggle-switch {
+  width: 34px;
+  height: 18px;
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.theme-brawlhalla-rankings .rankings-toggle-switch::after {
+  top: 3px;
+  left: 3px;
+  width: 12px;
+  height: 12px;
+  background: #050505;
+}
+
+.theme-brawlhalla-rankings .rankings-toggle input:checked + .rankings-toggle-switch {
+  background: #ff1717;
+}
+
+.theme-brawlhalla-rankings .rankings-toggle input:checked + .rankings-toggle-switch::after {
+  transform: translateX(16px);
+  background: white;
+}
+
+.theme-brawlhalla-rankings .rankings-hero {
+  position: relative;
+  isolation: isolate;
+}
+
+.theme-brawlhalla-rankings .rankings-hero::after {
+  position: absolute;
+  z-index: -1;
+  top: 18px;
+  right: 0;
+  width: min(240px, 28vw);
+  height: 190px;
+  content: "";
+  background: url("images/brawlhalla/ribbon.svg") center / contain no-repeat;
+  filter: grayscale(1) brightness(1.35);
+  opacity: 0.24;
+  pointer-events: none;
+}
 }
 
 .site-footer img,
