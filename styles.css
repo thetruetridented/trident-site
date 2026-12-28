@@ -3259,6 +3259,16 @@ body.theme-brawlhalla-rankings::before {
   clip-path: none;
 }
 
+.theme-colorforge .swf-drop-stack,
+.theme-colorforge .swf-drop {
+  width: 100%;
+  min-width: 0;
+}
+
+.theme-colorforge .swf-drop {
+  background: #1b1b1b !important;
+}
+
 .theme-colorforge .palette-group legend,
 .theme-colorforge .web-hue-control span,
 .theme-colorforge .web-hue-control output,
