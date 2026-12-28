@@ -2890,7 +2890,7 @@ body.theme-colorforge {
   content: "";
   background: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
   filter: brightness(0);
-  opacity: 0.62;
+  opacity: 0.1;
   image-rendering: crisp-edges;
 }
 
@@ -2971,7 +2971,7 @@ body.theme-colorforge {
   content: "";
   background: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
   filter: brightness(0);
-  opacity: 0.62;
+  opacity: 0.1;
   image-rendering: crisp-edges;
 }
 
