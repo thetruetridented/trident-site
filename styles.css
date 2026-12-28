@@ -2752,8 +2752,8 @@ body.theme-brawlhalla-rankings::before {
 }
 
 body.theme-colorforge::before {
-  opacity: 0.42;
-  filter: hue-rotate(145deg) saturate(1.45) contrast(1.24);
+  opacity: 0.34;
+  filter: hue-rotate(145deg) saturate(1.25) brightness(0.58) contrast(1.18);
 }
 
 body.theme-maps > *,
@@ -2796,7 +2796,7 @@ body.theme-brawlhalla-rankings::-webkit-scrollbar-thumb:hover {
 
 body.theme-colorforge {
   --brawl-scroll-thumb: #ff6685;
-  background: #ff0000;
+  background: #ffffff;
   color: white;
 }
 
@@ -2857,6 +2857,7 @@ body.theme-colorforge {
   content: "";
   background: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
   filter: brightness(0);
+  opacity: 0.62;
 }
 
 .theme-colorforge .swf-drop > * {
@@ -2925,6 +2926,7 @@ body.theme-colorforge {
   content: "";
   background: url("images/brawlhalla/panel.svg") center / 100% 100% no-repeat;
   filter: brightness(0);
+  opacity: 0.62;
 }
 
 .theme-colorforge .web-hue-control > *,
