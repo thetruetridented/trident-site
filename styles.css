@@ -6,6 +6,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Eras Bold ITC";
+  src: url("fonts/ErasBoldITC.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   font-family: "Acier Display", Arial, Helvetica, sans-serif;
@@ -106,6 +114,129 @@
 .theme-404 {
   background: #ff0000;
   color: white;
+}
+
+/* Brawlhalla uses Eras Bold for utility copy while preserving Acier for display headings. */
+.theme-maps,
+.theme-colorforge,
+.theme-mlojnir,
+.theme-brawlhalla-rankings {
+  font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif;
+}
+
+.theme-maps h1,
+.theme-maps h2,
+.theme-maps h3,
+.theme-colorforge h1,
+.theme-colorforge h2,
+.theme-colorforge h3,
+.theme-mlojnir h1,
+.theme-mlojnir h2,
+.theme-mlojnir h3,
+.theme-brawlhalla-rankings h1,
+.theme-brawlhalla-rankings h2,
+.theme-brawlhalla-rankings h3,
+.theme-maps .titlebar,
+.theme-colorforge .titlebar,
+.theme-mlojnir .titlebar,
+.theme-brawlhalla-rankings .titlebar {
+  font-family: "Acier Display", Arial, Helvetica, sans-serif;
+}
+
+.theme-maps .brawlhalla-nav a,
+.theme-colorforge .brawlhalla-nav a,
+.theme-mlojnir .brawlhalla-nav a,
+.theme-brawlhalla-rankings .brawlhalla-nav a {
+  padding: 9px 12px 9px 27px;
+  background: url("images/brawlhalla/sidebutton.png") left center / 18px 27px no-repeat;
+  font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.65), 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.theme-maps .brawlhalla-nav a:hover,
+.theme-colorforge .brawlhalla-nav a:hover,
+.theme-mlojnir .brawlhalla-nav a:hover,
+.theme-brawlhalla-rankings .brawlhalla-nav a:hover,
+.theme-maps .brawlhalla-nav a.active,
+.theme-colorforge .brawlhalla-nav a.active,
+.theme-mlojnir .brawlhalla-nav a.active,
+.theme-brawlhalla-rankings .brawlhalla-nav a.active {
+  background-image: url("images/brawlhalla/hoveredsidebutton.png");
+  color: white;
+}
+
+.theme-maps .feature-skip,
+.theme-maps .profile-link,
+.theme-maps .map-download,
+.theme-colorforge .colorforge-download-button,
+.theme-colorforge .outline-button,
+.theme-colorforge .build-button,
+.theme-mlojnir .version-button,
+.theme-brawlhalla-rankings .rankings-controls select {
+  position: relative;
+  isolation: isolate;
+  border: 0;
+  border-radius: 0;
+  background: transparent url("images/brawlhalla/button.png") center / 100% 100% no-repeat;
+  color: #050505;
+  font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.45), 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.theme-maps .feature-skip::after,
+.theme-maps .profile-link::after,
+.theme-maps .map-download::after,
+.theme-colorforge .colorforge-download-button::after,
+.theme-colorforge .outline-button::after,
+.theme-colorforge .build-button::after,
+.theme-mlojnir .version-button::after,
+.theme-brawlhalla-rankings .rankings-controls select::after {
+  position: absolute;
+  z-index: -1;
+  inset: -3px;
+  content: "";
+  opacity: 0;
+  background: linear-gradient(135deg, #ff1717 0 48%, #00e5ff 52% 100%);
+  clip-path: polygon(2% 5%, 90% 0, 100% 90%, 0 100%);
+  transition: opacity 160ms ease;
+}
+
+.theme-maps .feature-skip:hover::after,
+.theme-maps .profile-link:hover::after,
+.theme-maps .map-download:hover::after,
+.theme-colorforge .colorforge-download-button:hover::after,
+.theme-colorforge .outline-button:hover::after,
+.theme-colorforge .build-button:hover::after,
+.theme-mlojnir .version-button:hover::after,
+.theme-brawlhalla-rankings .rankings-controls select:hover::after {
+  opacity: 1;
+}
+
+.theme-maps .map-download:hover {
+  background-color: transparent;
+  color: #050505;
+  transform: scale(1.025, 1.05);
+}
+
+.theme-maps .map-eyebrow,
+.theme-maps .featured-label,
+.theme-maps .feature-skip,
+.theme-maps .profile-link,
+.theme-maps .collection-note,
+.theme-maps .map-install p,
+.theme-maps .map-footer,
+.theme-colorforge .colorforge-kicker,
+.theme-colorforge .workbench-label,
+.theme-colorforge .palette-note,
+.theme-colorforge .colorforge-download-callout p,
+.theme-colorforge .desktop-download-note,
+.theme-mlojnir .requirement-note,
+.theme-brawlhalla-rankings .rankings-explainer,
+.theme-brawlhalla-rankings .rankings-controls,
+.theme-brawlhalla-rankings .rankings-status {
+  font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.55), 0 4px 12px rgba(0, 0, 0, 0.42);
 }
 
 * {
