@@ -3064,6 +3064,11 @@ body.theme-colorforge {
   background-image: url("images/brawlhalla/scroll-handle-hover.png");
 }
 
+.theme-colorforge .palette-section .web-hue-control input::-webkit-slider-runnable-track,
+.theme-colorforge .palette-section .web-hue-control input::-moz-range-track {
+  background: #000000;
+}
+
 .theme-colorforge .build-section {
   display: flex;
   justify-content: center;
