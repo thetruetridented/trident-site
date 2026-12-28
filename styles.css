@@ -2783,8 +2783,15 @@ body.theme-colorforge::-webkit-scrollbar-thumb,
 body.theme-mlojnir::-webkit-scrollbar-thumb,
 body.theme-brawlhalla-rankings::-webkit-scrollbar-thumb {
   border: 2px solid transparent;
-  background: var(--brawl-scroll-thumb);
+  background: var(--brawl-scroll-thumb) url("images/brawlhalla/scroll-handle.png") center / 100% 100% no-repeat;
   background-clip: padding-box;
+}
+
+body.theme-maps::-webkit-scrollbar-thumb:hover,
+body.theme-colorforge::-webkit-scrollbar-thumb:hover,
+body.theme-mlojnir::-webkit-scrollbar-thumb:hover,
+body.theme-brawlhalla-rankings::-webkit-scrollbar-thumb:hover {
+  background-image: url("images/brawlhalla/scroll-handle-hover.png");
 }
 
 body.theme-colorforge {
@@ -2924,6 +2931,35 @@ body.theme-colorforge {
 .theme-colorforge .palette-group > * {
   position: relative;
   z-index: 1;
+}
+
+.theme-colorforge .web-hue-control input::-webkit-slider-thumb {
+  width: 28px;
+  height: 34px;
+  border: 0;
+  border-radius: 0;
+  background: url("images/brawlhalla/scroll-handle.png") center / 100% 100% no-repeat;
+  cursor: ns-resize;
+  appearance: none;
+}
+
+.theme-colorforge .web-hue-control input::-moz-range-thumb {
+  width: 28px;
+  height: 34px;
+  border: 0;
+  border-radius: 0;
+  background: url("images/brawlhalla/scroll-handle.png") center / 100% 100% no-repeat;
+  cursor: ns-resize;
+}
+
+.theme-colorforge .web-hue-control input:hover::-webkit-slider-thumb,
+.theme-colorforge .web-hue-control input:focus-visible::-webkit-slider-thumb {
+  background-image: url("images/brawlhalla/scroll-handle-hover.png");
+}
+
+.theme-colorforge .web-hue-control input:hover::-moz-range-thumb,
+.theme-colorforge .web-hue-control input:focus-visible::-moz-range-thumb {
+  background-image: url("images/brawlhalla/scroll-handle-hover.png");
 }
 
 .theme-colorforge .web-hue-control,
