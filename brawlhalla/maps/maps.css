@@ -16,8 +16,7 @@
 #featured-image { display: block; width: 100%; height: clamp(240px, 53vw, 760px); object-fit: contain; }
 .featured-caption { padding: 24px 28px; display: grid; align-items: center; grid-template-columns: minmax(0,1fr) minmax(225px, 350px); gap: 32px; }
 .featured-caption h2 { margin: 0; font-size: clamp(40px, 6vw, 77px); line-height: .96; font-weight: 400; }
-#featured-description, .map-description, .collection-note, .map-install p { font-family: Arial, Helvetica, sans-serif; color: #bdbdbd; line-height: 1.55; }
-#featured-description { margin: 10px 0 0; font-size: 16px; }
+.collection-note, .map-install p { font-family: Arial, Helvetica, sans-serif; color: #bdbdbd; line-height: 1.55; }
 .map-collection { padding-top: 75px; scroll-margin-top: 22px; }
 .collection-heading { margin-bottom: 10px; }
 .collection-heading h2 { font-size: clamp(44px, 7vw, 90px); line-height: .85; margin: 0; font-weight: 400; }
@@ -30,8 +29,8 @@
 .map-card-image:hover img { transform: scale(1.035); }
 .map-stage { position: absolute; bottom: 0; left: 0; background: #ff0000; padding: 7px 10px; font-size: 17px; color: #fff; line-height: 1; max-width: 100%; }
 .map-card-body { display: flex; flex-direction: column; flex: 1; padding: 20px; }
-.map-card-body h3 { margin: 0; font-size: clamp(28px, 3.0vw, 38px); line-height: 1.05; font-weight: 400; }
-.map-description { font-size: 14px; margin: 9px 0 18px; flex: 1; }
+.map-card-body h3 { margin: 0 0 18px; font-size: clamp(28px, 3.0vw, 38px); line-height: 1.05; font-weight: 400; }
+.map-card-body .map-actions { margin-top: auto; }
 .map-actions { display: flex; flex-direction: column; gap: 8px; }
 .map-download { display: flex; align-items: center; gap: 10px; background: #e90000; color: white; padding: 13px 14px; font-size: 20px; line-height: 1; transform-origin: center; transition: transform .17s cubic-bezier(.2,.8,.25,1.35),background .17s; }
 .map-download:hover { background: #ff2424; transform: scale(1.025,1.05); }

@@ -48,7 +48,6 @@
     get("featured-image-link").setAttribute("aria-label", "See " + name + " on GameBanana");
     get("featured-stage-name").textContent = card.querySelector(".map-stage").textContent;
     get("featured-title").textContent = name;
-    get("featured-description").textContent = card.querySelector(".map-description").textContent;
     const buttons = [...card.querySelector(".map-actions").children].map(node => node.cloneNode(true));
     get("featured-actions").replaceChildren(...buttons);
     get("featured-source").href = source.href;
