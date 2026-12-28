@@ -3083,6 +3083,27 @@ body.theme-colorforge {
   justify-self: center;
 }
 
+.theme-maps .feature-skip:focus,
+.theme-maps .profile-link:focus,
+.theme-maps .map-download:focus,
+.theme-colorforge .colorforge-download-button:focus,
+.theme-colorforge .outline-button:focus,
+.theme-colorforge .build-button:focus,
+.theme-mlojnir .version-button:focus,
+.theme-brawlhalla-rankings .rankings-controls select:focus {
+  outline: 0;
+  box-shadow: none;
+}
+
+.theme-brawlhalla-rankings .rankings-controls {
+  grid-template-columns: minmax(0, 1fr) minmax(94px, 0.55fr) minmax(84px, 0.5fr);
+}
+
+.theme-brawlhalla-rankings .rankings-toggle {
+  padding-right: 10px;
+  padding-left: 10px;
+}
+
 .site-footer img,
 .map-footer img {
   filter: grayscale(1);
