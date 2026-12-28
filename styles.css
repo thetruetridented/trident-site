@@ -411,7 +411,7 @@ body {
 .rankings-hero h1 {
   margin: 0;
   color: white;
-  font-size: clamp(74px, 12vw, 152px);
+  font-size: clamp(66px, 10vw, 132px);
   line-height: 0.76;
 }
 
