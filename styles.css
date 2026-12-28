@@ -2836,6 +2836,7 @@ body.theme-colorforge {
 
 .theme-colorforge .swf-drop-section {
   background: #000000;
+  grid-template-columns: 1fr;
 }
 
 .theme-colorforge .palette-section {
