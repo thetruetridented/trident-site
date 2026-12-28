@@ -2917,6 +2917,7 @@ body.theme-colorforge {
 }
 
 .theme-colorforge .drop-folder {
+  grid-column: 1;
   grid-row: 1 / span 2;
   width: 32px;
   height: 26px;
@@ -2928,8 +2929,20 @@ body.theme-colorforge {
   color: white;
 }
 
+.theme-colorforge .swf-drop > span[id$="-title"] {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  font-size: clamp(15px, 4.4vw, 20px);
+  white-space: nowrap;
+}
+
 .theme-colorforge .swf-drop small {
+  grid-column: 2;
+  grid-row: 2;
+  min-width: 0;
   color: rgba(255, 255, 255, 0.68);
+  white-space: normal;
 }
 
 .theme-colorforge .preset-palette-control,
@@ -3068,6 +3081,15 @@ body.theme-colorforge {
 
 .theme-colorforge .build-button {
   justify-self: center;
+}
+
+.theme-brawlhalla-rankings .rankings-page {
+  background: transparent;
+}
+
+body.theme-brawlhalla-rankings::before {
+  opacity: 0.26;
+  filter: grayscale(1) brightness(0.78) contrast(1.18);
 }
 
 .theme-colorforge .web-hue-control,
