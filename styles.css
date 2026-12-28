@@ -2828,6 +2828,20 @@ body.theme-colorforge {
   background: transparent;
 }
 
+.theme-colorforge .swf-drop-section {
+  background: #000000;
+}
+
+.theme-colorforge .palette-section {
+  background: #ffffff;
+  color: #000000;
+}
+
+.theme-colorforge .palette-section h2,
+.theme-colorforge .palette-section .palette-note {
+  color: #000000;
+}
+
 .theme-colorforge .swf-drop-section::before,
 .theme-colorforge .palette-section::before,
 .theme-colorforge .build-section::before {
