@@ -2905,7 +2905,18 @@ body.theme-colorforge {
 .theme-colorforge .preset-palette-control span,
 .theme-colorforge .palette-file-actions,
 .theme-colorforge .palette-file-actions label {
-  font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif;
+  color: white;
+  font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif !important;
+}
+
+.theme-colorforge .preset-palette-control span {
+  color: white;
+}
+
+.theme-colorforge .preset-palette-control select,
+.theme-colorforge .preset-palette-control select option {
+  color: white;
+  font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif !important;
 }
 
 .theme-colorforge .palette-name-control input,
@@ -2948,7 +2959,7 @@ body.theme-colorforge {
   height: 34px;
   border: 0;
   border-radius: 0;
-  background: url("images/brawlhalla/scroll-handle.png") center / 100% 100% no-repeat;
+  background: url("images/brawlhalla/scroll-handle-hover.png") center / 100% 100% no-repeat;
   cursor: ns-resize;
   appearance: none;
 }
@@ -2958,7 +2969,7 @@ body.theme-colorforge {
   height: 34px;
   border: 0;
   border-radius: 0;
-  background: url("images/brawlhalla/scroll-handle.png") center / 100% 100% no-repeat;
+  background: url("images/brawlhalla/scroll-handle-hover.png") center / 100% 100% no-repeat;
   cursor: ns-resize;
 }
 
@@ -2970,6 +2981,31 @@ body.theme-colorforge {
 .theme-colorforge .web-hue-control input:hover::-moz-range-thumb,
 .theme-colorforge .web-hue-control input:focus-visible::-moz-range-thumb {
   background-image: url("images/brawlhalla/scroll-handle-hover.png");
+}
+
+.theme-colorforge .build-section {
+  display: flex;
+  justify-content: center;
+}
+
+.theme-colorforge .build-controls {
+  width: min(100%, 430px);
+  min-width: 0;
+  justify-items: center;
+}
+
+.theme-colorforge .pushbyte-control {
+  width: 100%;
+  text-align: center;
+}
+
+.theme-colorforge .pushbyte-control > span {
+  color: white;
+  font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif;
+}
+
+.theme-colorforge .build-button {
+  justify-self: center;
 }
 
 .theme-colorforge .web-hue-control,

@@ -124,7 +124,7 @@ function selectGameBuild() {
 
 async function loadCatalog() {
   const retry = document.querySelector("#retry-catalog");
-  retry.hidden = true;
+  if (retry) retry.hidden = true;
   try {
     const response = await fetch(`${API_ROOT}/api/colorswap/catalog`, { cache: "no-store", signal: AbortSignal.timeout(60000) });
     if (!response.ok) throw new Error("Color catalog could not be loaded.");
@@ -138,17 +138,19 @@ async function loadCatalog() {
     selectGameBuild();
     select.disabled = false;
     pushbyteSelect.disabled = false;
-    document.querySelector("#catalog-status").textContent = "Colors loaded. Select the game build your source files came from.";
+    const catalogStatus = document.querySelector("#catalog-status");
+    if (catalogStatus) catalogStatus.textContent = "Colors loaded. Select the game build your source files came from.";
   } catch (error) {
     activeCatalog = null;
-    document.querySelector("#catalog-status").textContent = "Unable to load color indexes. Retry when the server is available.";
-    retry.hidden = false;
+    const catalogStatus = document.querySelector("#catalog-status");
+    if (catalogStatus) catalogStatus.textContent = "Unable to load color indexes. Retry when the server is available.";
+    if (retry) retry.hidden = false;
     updateBuildState();
   }
 }
 
 document.querySelector("#game-build").addEventListener("change", selectGameBuild);
-document.querySelector("#retry-catalog").addEventListener("click", loadCatalog);
+document.querySelector("#retry-catalog")?.addEventListener("click", loadCatalog);
 
 function selectedTeamColorName() {
   return pushbyteSelect.value.startsWith("team:") ? pushbyteSelect.value.slice(5) : null;
