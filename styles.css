@@ -2843,6 +2843,28 @@ body.theme-colorforge {
 }
 
 .theme-colorforge .swf-drop-section::before,
+.theme-colorforge .palette-section::before {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  display: block;
+  width: 100vw;
+  border: 0;
+  content: "";
+  transform: translateX(-50%);
+}
+
+.theme-colorforge .swf-drop-section::before {
+  background: #000000;
+}
+
+.theme-colorforge .palette-section::before {
+  background: #ffffff;
+}
+
+.theme-colorforge .swf-drop-section::before,
 .theme-colorforge .palette-section::before,
 .theme-colorforge .build-section::before {
   display: none;
