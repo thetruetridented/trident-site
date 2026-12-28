@@ -150,6 +150,7 @@
   padding: 9px 12px 9px 27px;
   background: url("images/brawlhalla/sidebutton.png") left center / 18px 27px no-repeat;
   font-family: "Eras Bold ITC", Arial, Helvetica, sans-serif;
+  filter: grayscale(1);
   text-shadow: none;
 }
 
